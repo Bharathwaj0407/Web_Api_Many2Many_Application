@@ -34,9 +34,5 @@ public class UserPostController : ControllerBase
         return await userPostService.EditUserPost(id, userPost);
     }
 
-    //[HttpDelete("{id:int}")] // ✅ Add explicit id parameter
-    //public async Task<UserPost> DeleteUserPost(int id)
-    //{
-    //    return await userPostService.DeleteUserPost(id);
-    //}
+    
 }
