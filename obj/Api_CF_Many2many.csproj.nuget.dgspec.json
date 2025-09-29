@@ -1,0 +1,423 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2many\\Api_CF_Many2many.csproj": {}
+  },
+  "projects": {
+    "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Application\\Api_CF_Many2manySln.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Application\\Api_CF_Many2manySln.Application.csproj",
+        "projectName": "Api_CF_Many2manySln.Application",
+        "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Application\\Api_CF_Many2manySln.Application.csproj",
+        "packagesPath": "C:\\Users\\Bharathwaj\\.nuget\\packages\\",
+        "outputPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Bharathwaj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj": {
+                "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Data\\Api_CF_Many2manySln.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Data\\Api_CF_Many2manySln.Data.csproj",
+        "projectName": "Api_CF_Many2manySln.Data",
+        "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Data\\Api_CF_Many2manySln.Data.csproj",
+        "packagesPath": "C:\\Users\\Bharathwaj\\.nuget\\packages\\",
+        "outputPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Bharathwaj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj": {
+                "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj",
+        "projectName": "Api_CF_Many2manySln.Domain",
+        "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj",
+        "packagesPath": "C:\\Users\\Bharathwaj\\.nuget\\packages\\",
+        "outputPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Bharathwaj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Infrastucture\\Api_CF_Many2manySln.Infrastucture.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Infrastucture\\Api_CF_Many2manySln.Infrastucture.csproj",
+        "projectName": "Api_CF_Many2manySln.Infrastucture",
+        "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Infrastucture\\Api_CF_Many2manySln.Infrastucture.csproj",
+        "packagesPath": "C:\\Users\\Bharathwaj\\.nuget\\packages\\",
+        "outputPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Infrastucture\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Bharathwaj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Application\\Api_CF_Many2manySln.Application.csproj": {
+                "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Application\\Api_CF_Many2manySln.Application.csproj"
+              },
+              "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Data\\Api_CF_Many2manySln.Data.csproj": {
+                "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Data\\Api_CF_Many2manySln.Data.csproj"
+              },
+              "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj": {
+                "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2ManySln.Domain\\Api_CF_Many2manySln.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2many\\Api_CF_Many2many.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2many\\Api_CF_Many2many.csproj",
+        "projectName": "Api_CF_Many2many",
+        "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2many\\Api_CF_Many2many.csproj",
+        "packagesPath": "C:\\Users\\Bharathwaj\\.nuget\\packages\\",
+        "outputPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2many\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Bharathwaj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Data\\Api_CF_Many2manySln.Data.csproj": {
+                "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Data\\Api_CF_Many2manySln.Data.csproj"
+              },
+              "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Infrastucture\\Api_CF_Many2manySln.Infrastucture.csproj": {
+                "projectPath": "D:\\WebApi_Practice\\Api_CF_Many2manySln\\Api_CF_Many2manySln.Infrastucture\\Api_CF_Many2manySln.Infrastucture.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

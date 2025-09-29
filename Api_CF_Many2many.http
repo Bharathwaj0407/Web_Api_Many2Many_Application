@@ -1,0 +1,6 @@
+@Api_CF_Many2many_HostAddress = http://localhost:5118
+
+GET {{Api_CF_Many2many_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
